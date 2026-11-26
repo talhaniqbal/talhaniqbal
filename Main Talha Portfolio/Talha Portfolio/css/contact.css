@@ -1,0 +1,27 @@
+.cgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:34px;align-items:start}
+.info{display:flex;flex-direction:column;gap:18px}
+.ic{display:flex;gap:18px;align-items:center;padding:22px 24px;background:var(--panel);border:1px solid var(--line);border-radius:22px}
+.ic>span{flex:none;width:52px;height:52px;display:grid;place-items:center;border-radius:16px;background:rgba(var(--elec-rgb),.08);border:1px solid rgba(var(--elec-rgb),.2)}
+.ic svg,.soc2 svg{fill:none;stroke:var(--elec);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.ic span svg{width:26px;height:26px}
+.ic small,.soc2>small{display:block;color:var(--mute);font-size:.85rem}.ic p{font-weight:600}
+.ic a{font-weight:600;word-break:break-all;transition:color .25s}.ic a:hover{color:var(--elec)}
+.soc2{padding:22px 24px;background:var(--panel);border:1px solid var(--line);border-radius:22px}
+.soc2>div{display:flex;gap:12px;margin-top:14px}
+.soc2 a{width:52px;height:52px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;transition:.3s}
+.soc2 svg{width:24px;height:24px}.soc2 a:hover{background:var(--grad);border-color:transparent;transform:translateY(-4px);box-shadow:0 12px 30px -8px var(--vio)}.soc2 a:hover svg{stroke:#fff}
+.fcard{padding:clamp(26px,4vw,46px);background:rgba(var(--panel-rgb),.85);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:30px;box-shadow:0 30px 80px -40px rgba(var(--blue-rgb),.5)}
+.invite{font:700 clamp(1.2rem,2.2vw,1.55rem)/1.35 var(--d);margin-bottom:30px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.f{position:relative;margin-bottom:18px}
+.f input,.f select,.f textarea{width:100%;font:500 1rem var(--b);color:var(--text);background:rgba(0,0,0,.25);border:1px solid var(--line);border-radius:16px;padding:26px 18px 10px;transition:border-color .3s,box-shadow .3s,background .3s;resize:vertical}
+.f select{appearance:none;-webkit-appearance:none;cursor:pointer;padding-right:44px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%239aa0b4' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;background-size:20px}
+.f option{background:#1e2028;color:var(--text)}
+.f label{position:absolute;left:19px;top:19px;color:var(--mute);pointer-events:none;transform-origin:left top;transition:transform .25s cubic-bezier(.2,.7,.2,1),color .25s}
+.f input:focus+label,.f input:not(:placeholder-shown)+label,.f textarea:focus+label,.f textarea:not(:placeholder-shown)+label,.f select:focus+label,.f select:valid+label{transform:translateY(-12px) scale(.75);color:var(--elec)}
+.f input:focus,.f select:focus,.f textarea:focus{outline:0;background:rgba(0,0,0,.35);border-color:var(--blue);box-shadow:0 0 0 4px rgba(var(--blue-rgb),.2),0 0 30px -4px rgba(var(--vio-rgb),.55)}
+.f input:not(:placeholder-shown):not(:focus):invalid{border-color:#ff6b8b}
+.fcard .btn{width:100%;border:0;font:600 1.05rem var(--b);cursor:pointer;margin-top:6px}
+.status{min-height:1.5em;margin-top:16px;text-align:center;color:var(--mute);font-size:.95rem}.status.ok{color:#3ddc97}.status.err{color:#ff8fa8}
+@media(max-width:900px){.cgrid{grid-template-columns:1fr}}
+@media(max-width:560px){.two{grid-template-columns:1fr;gap:0}}
+.soc2 a.t{font:700 .95rem var(--d)}.ic a.wa{color:var(--text)}

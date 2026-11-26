@@ -1,0 +1,11 @@
+.awlist{display:flex;flex-direction:column;gap:34px;max-width:960px}
+.aw{display:grid;grid-template-columns:170px 1fr;gap:30px;align-items:center}
+.yr{font:800 clamp(2.6rem,5vw,4rem)/1 var(--d);background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;text-align:right}
+.acard{display:flex;gap:28px;align-items:flex-start;padding:36px 34px;background:var(--panel);border:1px solid var(--line);border-radius:26px;transition:transform .4s cubic-bezier(.2,.7,.2,1),border-color .4s,box-shadow .4s}
+.acard:hover{transform:translateY(-8px);border-color:rgba(var(--vio-rgb),.7);box-shadow:0 22px 60px -18px rgba(var(--vio-rgb),.55),0 0 40px -12px rgba(var(--blue-rgb),.5)}
+.acard svg{flex:none;width:34px;height:34px;padding:14px;box-sizing:content-box;fill:none;stroke:var(--elec);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;border-radius:20px;background:rgba(var(--elec-rgb),.08);border:1px solid rgba(var(--elec-rgb),.2);transition:box-shadow .4s}
+.acard:hover svg{box-shadow:0 0 30px -4px rgba(var(--elec-rgb),.5)}
+.acard h3{font-size:1.6rem;margin-bottom:8px}.by{color:var(--elec);font-size:.95rem;margin-bottom:12px}.by b{font-weight:600}
+.acard p:last-child{color:#c4c8d8}
+.awlist+.cta{margin-top:110px}
+@media(max-width:760px){.aw{grid-template-columns:1fr;gap:12px}.yr{text-align:left}.acard{flex-direction:column;gap:20px;padding:28px 24px}}

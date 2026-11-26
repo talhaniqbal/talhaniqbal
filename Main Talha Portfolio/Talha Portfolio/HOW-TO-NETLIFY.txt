@@ -1,0 +1,48 @@
+YOUR WEBSITE FOR NETLIFY  (read this first)
+===========================================
+All your website words, prices, awards, projects, images, colors and your admin password live in ONE file called:  data.js
+(It is in the main folder, next to index.html.)
+
+HOW TO CHANGE SOMETHING SO EVERYONE SEES IT
+-------------------------------------------
+1. Open your admin page. Either go to  yourwebsite.netlify.app/admin/   or open the "admin" folder on your computer and double-click index.html.
+2. Log in:  admin  /  Admin@123   (the first time only)
+3. Change whatever you want in the sections (Home, Portfolio, Projects, About, Services, Awards, Contact, Images, Color themes).
+4. Click "Save changes".
+5. Click the blue "Download data.js" button. A file called data.js lands in your Downloads folder.
+   (If your computer names it "data (1).js", rename it to exactly:  data.js)
+6. Open your website folder on your computer. Delete the OLD data.js and put the NEW data.js there (or just paste it and choose "Replace").
+7. Go to netlify.com > your site > "Deploys" tab. Drag your whole website folder into the box that says to drag and drop your site folder.
+8. Wait for "Published". Now everyone sees your changes. (Press Ctrl+F5 if you still see the old version.)
+
+Until step 8, only you can see your changes, and only in your own browser. That is normal.
+
+CHANGING THE PASSWORD (first time)
+----------------------------------
+1. Log in with admin / Admin@123. You land on "Password & login".
+2. Choose a new username (or keep admin). Type Admin@123 as the current password. Type your new password twice (8+ letters). Click "Update login".
+3. Then do steps 5-8 above so the new password works everywhere.
+Do this before you share your website.
+
+IS IT SAFE?
+-----------
+Anyone can open yourwebsite.netlify.app/admin/, but they can only change THEIR OWN screen. They cannot change your real website, because your real website only changes when YOU upload a new data.js to Netlify. Keep your Netlify login private.
+
+CONTACT FORM
+------------
+Messages from your Contact page arrive in Netlify: your site > "Forms" > "contact". In Netlify you can turn on email alerts (Site configuration > Notifications > Form submissions).
+
+PHONE USERS
+-----------
+You can also use the admin page on a phone, but saving the data.js file into your folder is easier on a computer.
+
+IMAGES
+------
+When you upload an image in the admin panel it is stored INSIDE data.js (photos are shrunk automatically), so you never need to move image files by hand.
+
+IF THE ADMIN PAGE EVER LOOKS EMPTY OR STUCK
+-------------------------------------------
+1. Press Ctrl + F5 (Windows) or Cmd + Shift + R (Mac) to reload it fresh.
+2. Log in again with your username and password. On the very first time it is admin / Admin@123.
+3. In the Dashboard, click "Discard unpublished changes in this browser" if something looks wrong. It only clears edits you did not publish yet.
+4. Still stuck? Open the admin page in a private/incognito window. That always starts clean.
